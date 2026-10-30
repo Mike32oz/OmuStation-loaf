@@ -11,6 +11,9 @@
   id: JobCourier
 
 - type: playTimeTracker
+  id: JobMailGoblin
+
+- type: playTimeTracker
   id: JobNanoTrasenSpectre
 
 - type: playTimeTracker
@@ -33,3 +36,6 @@
 
 - type: playTimeTracker
   id: JobSecuritySergeant
+
+- type: playTimeTracker
+  id: JobCustodii

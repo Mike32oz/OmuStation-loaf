@@ -1,0 +1,13 @@
+- type: localizedDataset
+  id: MedibotAds
+  values:
+    prefix: advertisement-medibot-
+    # Goobstation - Medibot AM advertisement; originally 17
+    # Omu - remove AM advertisement, returning count to 17
+    count: 17
+
+- type: localizedDataset
+  id: FirebotAd
+  values:
+    prefix: advertisement-firebot-
+    count: 4
